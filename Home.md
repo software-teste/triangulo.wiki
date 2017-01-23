@@ -7,6 +7,10 @@ Ciclo de um projeto: entender (wiki), planejar(wiki e código-fonte), construir 
 ![Printscreen do quadro de nossa discussão sobre UI](images/analise.jpeg)
 
 
+[[images/analise.jpeg]]
+
+
+
 ## Entender
 
 
