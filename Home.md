@@ -4,11 +4,7 @@
 Ciclo de um projeto: entender (wiki), planejar(wiki e código-fonte), construir (código-fonte) e validar (executar código-fonte).
 
 
-![Printscreen do quadro de nossa discussão sobre UI](images/analise.jpeg)
-
-
 [[images/analise.jpeg]]
-
 
 
 ## Entender
