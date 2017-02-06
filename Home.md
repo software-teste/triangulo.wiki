@@ -8,6 +8,10 @@ Ciclo de um projeto: entender (wiki), planejar(wiki e código-fonte), construir 
 
 [[images/analise.jpeg]]
 
+_observações sobre UIX acima_
+
+- Função triângulo [nome] ponto_a ponto_b ponto_c, os pontos são coordenadas (x,y) na tela
+
 
 ## Planejar
 
@@ -16,7 +20,7 @@ Ciclo de um projeto: entender (wiki), planejar(wiki e código-fonte), construir 
 Considerando os 3 pontos do triângulo, é possível verificar calculando a determinante conforme http://brasilescola.uol.com.br/matematica/condicao-alinhamento-tres-pontos-utilizando-determinantes.htm
 
 __Estratégia botton-up de TDD__
-- [X] Criar o teste da classe Triangulo.js método construtor
+- [ ] Criar o teste da classe Triangulo.js método construtor
 - [ ] Criar o teste do WebService para ligar a UI
 
 **Triangulo [nome] ponto_a linha_a angulo_b linha_b angulo_c linha_c**
@@ -30,7 +34,7 @@ __Estratégia top-down de TDD__
 
 **Triangulo [nome] ponto_a ponto_b ponto_c**
 
-- [X] Criar o teste da classe Triangulo.js método construtor
+- [ ] Criar o teste da classe Triangulo.js método construtor
 - [ ] Criar o teste do WebService para ligar a UI
 
 **Triangulo [nome] ponto_a linha_a angulo_b linha_b angulo_c linha_c**
@@ -54,6 +58,10 @@ __Estratégia top-down de TDD__
   - [Mocha](https://mochajs.org/) versão 3 ``npm install mocha --save``
   - [Should](https://shouldjs.github.io) versão 11 ``npm install should --save``
   - [JSmockito](http://jsmockito.org)
+  - [Chai](http://chaijs.com) versão 3.5.0 ``npm install chai --save``
+  - [Chai-HTTP](http://chaijs.com/plugins/chai-http) versão 3.0.0 ``npm install chai-http --save``
+- Web Service
+  - [express]() versão 4.14.1
 - **Editor de código-fonte** e/ou **IDE**
   - [Atom](https://atom.io)
   - [Eclipse](https://www.eclipse.org)
@@ -66,6 +74,7 @@ __Estratégia top-down de TDD__
 2. Baixar código-fonte ``git clone https://github.com/software-teste/triangulo.git``
 3. Acessar diretório do projeto ``cd triangulo``
 4. Baixar bibliotecas do projeto ``npm install``
+5. Testar o projeto ``npm test``
 
 ## Trabalho diário
 
