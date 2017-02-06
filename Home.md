@@ -59,3 +59,24 @@ __Estratégia top-down de TDD__
   - [Eclipse](https://www.eclipse.org)
   - [Netbeans](http://netbeans.org)
   - [IntelliJ IDEA](https://www.jetbrains.com/idea/)
+
+## Primeiros passos no projeto
+
+1. Instalar git, nodejs e npm
+2. Baixar código-fonte ``git clone https://github.com/software-teste/triangulo.git``
+3. Acessar diretório do projeto ``cd triangulo``
+4. Baixar bibliotecas do projeto ``npm install``
+
+## Trabalho diário
+
+1. Acessar diretório do projeto ``cd triangulo``
+2. Baixar código-fonte atualizado ``git pull``
+3. Criar _branch local_ ``git checkout -b meu_branch_local``
+4. Fazer as modificações
+5. Adicionar mudanças para publicar git local ``git add [arquivos]``
+6. Publicar localmente no git ``git commit``
+7. Voltar ao _branch master_ ``git checkout master``
+8. Verificar se tem atualizações no servidor e baixar código-fonte ``git pull``
+9. Mesclar modificações (suas modificações e as modificações atualizadas no servidor) ``git merge meu_branch_local``
+10. _Resolver conflitos, se o git não os resolveu_
+11. Publicar tudo ``git push``
