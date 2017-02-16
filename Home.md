@@ -20,8 +20,8 @@ _observações sobre UIX acima_
 Considerando os 3 pontos do triângulo, é possível verificar calculando a determinante conforme http://brasilescola.uol.com.br/matematica/condicao-alinhamento-tres-pontos-utilizando-determinantes.htm
 
 __Estratégia botton-up de TDD__
-- [ ] Criar o teste da classe Triangulo.js método construtor
-- [ ] Criar o teste do WebService para ligar a UI
+- [X] Criar o teste da classe Triangulo.js método construtor
+- [X] Criar o teste do WebService para ligar a UI
 
 **Triangulo [nome] ponto_a linha_a angulo_b linha_b angulo_c linha_c**
 
@@ -34,8 +34,8 @@ __Estratégia top-down de TDD__
 
 **Triangulo [nome] ponto_a ponto_b ponto_c**
 
-- [ ] Criar o teste da classe Triangulo.js método construtor
-- [ ] Criar o teste do WebService para ligar a UI
+- [X] Criar o teste da classe Triangulo.js método construtor
+- [X] Criar o teste do WebService para ligar a UI
 
 **Triangulo [nome] ponto_a linha_a angulo_b linha_b angulo_c linha_c**
 
